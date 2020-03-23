@@ -1,3 +1,3 @@
-Welcome to the NeatForm wiki!
+Welcome to NeatForm wiki!
 
 Documentation is coming soon.
