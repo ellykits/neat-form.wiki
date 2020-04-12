@@ -1,1 +1,1 @@
-License Apache 2.0
+Created by [Elly Nerdstone](https://github.com/ellykits) with the help of some [awesome contributors](https://github.com/ellykits/neat-form#awesome-contributors). License Apache 2.0
