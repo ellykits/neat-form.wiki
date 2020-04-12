@@ -13,3 +13,6 @@ Below are the features provided by this library.
 * Skip logic - hiding and showing of views depending on particular conditions
 * View validation - validating values
 
+### Contribution
+Contributions to neat form are are welcomed.
+Kindly create an issue for the bug fix or new feature you are adding/want added
