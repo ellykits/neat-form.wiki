@@ -8,7 +8,7 @@ Form
 * [Building and Obtaining Data from a Form](https://github.com/ellykits/neat-form/wiki/5.1.-Building-and-Obtaining-Data-form-a-Form)
 * [Adding Rules](https://github.com/ellykits/neat-form/wiki/5.2.-Adding-Rules)
 
-View
+Views
 * [NeatForm View Specification](https://github.com/ellykits/neat-form/wiki/6.-Neat-Form-views-fields)
 
   * [EditText](https://github.com/ellykits/neat-form/wiki/6.1.-EditTextNFormView)
