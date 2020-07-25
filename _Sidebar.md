@@ -19,3 +19,5 @@ Views
   * [Spinner](https://github.com/ellykits/neat-form/wiki/6.6.-SpinnerNFormView)
   * [Radio Group](https://github.com/ellykits/neat-form/wiki/6.7.-RadioGroupView)
   * [Multiple Checkbox List](https://github.com/ellykits/neat-form/wiki/6.8.-MultiChoiceCheckBox)
+  * [Toast Notification](https://github.com/ellykits/neat-form/wiki/6.9.-NotificationNFormView)
+
